@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1c">
+<meta name="description" content="NOVALYS Digital Studio : design, motion, web, produits digitaux et création de contenu.">
+<title>NOVALYS — Digital Studio</title>
+<style>
+:root{--bg:#090d1c;--panel:#11182b;--text:#f5f7ff;--muted:#aab3cc;--cyan:#38d9ff;--pink:#f15bdb;--purple:#9271ff;--line:#27314b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090d1ceF;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:25px;font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,var(--cyan),var(--pink));background-clip:text;color:transparent}
+nav{display:flex;align-items:center;gap:22px;font-size:14px}
+nav a:hover{color:var(--cyan)}
+.lang{background:var(--panel);border:1px solid var(--line);color:white;padding:8px 12px;border-radius:10px}
+.hero{padding:95px 0 80px;text-align:center;background:radial-gradient(ellipse at 20% 10%,#263b70 0,transparent 40%),radial-gradient(ellipse at 80% 30%,#50234e 0,transparent 38%)}
+.tag{display:inline-block;padding:7px 15px;border:1px solid #53618a;border-radius:30px;color:var(--cyan);font-size:13px}
+h1{font-size:clamp(42px,8vw,78px);line-height:1.08;margin:25px 0 18px;letter-spacing:-3px}
+.gradient{background:linear-gradient(90deg,var(--cyan),#a18aff,var(--pink));background-clip:text;color:transparent}
+.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:18px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 21px;border-radius:12px;font-weight:700;background:linear-gradient(100deg,#387cff,#a04eff);color:white;border:0}
+.btn.secondary{background:transparent;border:1px solid #64708f}
+section{padding:75px 0}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head h2{font-size:clamp(28px,5vw,42px);margin:0 0 8px}
+.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service,.product,.about-card,.contact-card{background:linear-gradient(145deg,#151e35,#0f1526);border:1px solid var(--line);border-radius:18px;padding:24px}
+.service{transition:.2s}
+.service:hover,.product:hover{transform:translateY(-5px);border-color:#6679d9}
+.symbol{font-size:30px}
+.service h3,.product h3{margin:12px 0 5px}
+.service p,.product p{color:var(--muted);font-size:14px}
+.pill{display:inline-block;font-size:11px;color:var(--cyan);border:1px solid #315c77;padding:4px 9px;border-radius:20px;margin-top:10px}
+.shop{background:#0d1324}
+.product{display:flex;flex-direction:column;min-height:260px}
+.product .btn{margin-top:auto;text-align:center}
+.price{font-size:23px;font-weight:800;margin:12px 0}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.about-card h3{font-size:23px}
+.stat{font-size:28px;font-weight:900;color:var(--cyan)}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input,textarea,select{width:100%;padding:13px;margin:7px 0 14px;background:#090f20;border:1px solid var(--line);border-radius:10px;color:white}
+label{font-size:13px;color:var(--muted)}
+textarea{min-height:120px;resize:vertical}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
+footer strong{color:white}
+.notice{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:760px){
+ .nav{flex-wrap:wrap;padding:12px 0}
+ nav{order:3;width:100%;overflow-x:auto;padding:8px 0;gap:18px}
+ nav a{white-space:nowrap}
+ .grid{grid-template-columns:1fr}
+ .about-layout,.contact-layout{grid-template-columns:1fr}
+ .hero{padding:70px 0}
+ section{padding:55px 0}
+ h1{letter-spacing:-2px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="#home">NOVALYS</a>
+<nav>
+<a href="#home" data-fr="Accueil" data-en="Home">Accueil</a>
+<a href="#services" data-fr="Services" data-en="Services">Services</a>
+<a href="#shop" data-fr="Boutique" data-en="Shop">Boutique</a>
+<a href="#about" data-fr="À propos" data-en="About">À propos</a>
+<a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+</nav>
+<button class="lang" id="language">EN</button>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<span class="tag" data-fr="STUDIO DIGITAL CRÉATIF" data-en="CREATIVE DIGITAL STUDIO">STUDIO DIGITAL CRÉATIF</span>
+<h1 data-fr="Des idées créatives.<br><span class='gradient'>Un impact mondial.</span>" data-en="Creative ideas.<br><span class='gradient'>Global impact.</span>">Des idées créatives.<br><span class="gradient">Un impact mondial.</span></h1>
+<p data-fr="Nous transformons les idées en expériences numériques. Design, vidéo, web et produits digitaux : bienvenue dans l'univers NOVALYS." data-en="We turn ideas into digital experiences. Design, video, web and digital products: welcome to NOVALYS.">Nous transformons les idées en expériences numériques. Design, vidéo, web et produits digitaux : bienvenue dans l'univers NOVALYS.</p>
+<div class="actions">
+<a class="btn" href="#services" data-fr="Découvrir nos services" data-en="Explore our services">Découvrir nos services</a>
+<a class="btn secondary" href="#shop" data-fr="Visiter la boutique" data-en="Visit the shop">Visiter la boutique</a>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="section-head">
+<h2 data-fr="Nos expertises" data-en="What we do">Nos expertises</h2>
+<p data-fr="Cinq univers. Une seule vision : créer mieux." data-en="Five creative worlds. One vision: create better.">Cinq univers. Une seule vision : créer mieux.</p>
+</div>
+<div class="grid">
+<article class="service"><div class="symbol">🎨</div><h3>NOVALYS DESIGN</h3><p data-fr="Logos, identités visuelles, flyers, affiches et visuels pour les réseaux sociaux." data-en="Logos, visual identities, flyers, posters and social media graphics.">Logos, identités visuelles, flyers, affiches et visuels pour les réseaux sociaux.</p><span class="pill">CREATIVE DESIGN</span></article>
+<article class="service"><div class="symbol">🎬</div><h3>NOVALYS MOTION</h3><p data-fr="Montage vidéo, publicités, animations graphiques et présentations de produits." data-en="Video editing, ads, motion graphics and product presentations.">Montage vidéo, publicités, animations graphiques et présentations de produits.</p><span class="pill">VIDEO & MOTION</span></article>
+<article class="service"><div class="symbol">💻</div><h3>NOVALYS WEB</h3><p data-fr="Sites vitrines, pages de vente, catalogues digitaux et interfaces web." data-en="Showcase websites, sales pages, digital catalogs and web interfaces.">Sites vitrines, pages de vente, catalogues digitaux et interfaces web.</p><span class="pill">WEB SOLUTIONS</span></article>
+<article class="service"><div class="symbol">📦</div><h3>NOVALYS DIGITAL</h3><p data-fr="E-books, modèles Canva, CV, documents professionnels et kits numériques." data-en="E-books, Canva templates, CVs, professional documents and digital kits.">E-books, modèles Canva, CV, documents professionnels et kits numériques.</p><span class="pill">DIGITAL PRODUCTS</span></article>
+<article class="service"><div class="symbol">✍️</div><h3>NOVALYS CONTENT</h3><p data-fr="Textes publicitaires, descriptions de produits, scripts vidéo et publications." data-en="Ad copy, product descriptions, video scripts and social media content.">Textes publicitaires, descriptions de produits, scripts vidéo et publications.</p><span class="pill">CONTENT STUDIO</span></article>
+<article class="service"><div class="symbol">✨</div><h3 data-fr="Notre vision" data-en="Our vision">Notre vision</h3><p data-fr="Rendre la créativité et les outils numériques accessibles aux projets ambitieux." data-en="Making creativity and digital tools accessible to ambitious projects.">Rendre la créativité et les outils numériques accessibles aux projets ambitieux.</p><span class="pill">CREATE · INNOVATE · ELEVATE</span></article>
+</div>
+</div>
+</section>
+
+<section class="shop" id="shop">
+<div class="container">
+<div class="section-head">
+<h2 data-fr="La boutique NOVALYS" data-en="The NOVALYS Shop">La boutique NOVALYS</h2>
+<p data-fr="Des ressources digitales conçues pour donner vie à tes idées." data-en="Digital resources designed to bring your ideas to life.">Des ressources digitales conçues pour donner vie à tes idées.</p>
+</div>
+<div class="grid">
+<article class="product"><div class="symbol">🚀</div><h3>NOVALYS CREATIVE KIT</h3><p data-fr="Un kit de modèles créatifs pour tes publications, flyers et présentations." data-en="A creative template kit for your posts, flyers and presentations.">Un kit de modèles créatifs pour tes publications, flyers et présentations.</p><div class="price" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</div><span class="pill">COMING SOON</span></article>
+<article class="product"><div class="symbol">🖼️</div><h3 data-fr="Social Media Pack" data-en="Social Media Pack">Social Media Pack</h3><p data-fr="Des modèles pour préparer des publications cohérentes et attractives." data-en="Templates to create consistent and engaging social posts.">Des modèles pour préparer des publications cohérentes et attractives.</p><div class="price" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</div><span class="pill">COMING SOON</span></article>
+<article class="product"><div class="symbol">📚</div><h3 data-fr="Creator Toolkit" data-en="Creator Toolkit">Creator Toolkit</h3><p data-fr="Des ressources pour organiser et développer tes projets créatifs." data-en="Resources to organize and grow your creative projects.">Des ressources pour organiser et développer tes projets créatifs.</p><div class="price" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</div><span class="pill">COMING SOON</span></article>
+</div>
+<p class="notice" style="text-align:center" data-fr="La boutique est une vitrine de présentation. Les paiements et téléchargements seront activés ultérieurement." data-en="This shop is currently a product showcase. Payments and downloads will be enabled later.">La boutique est une vitrine de présentation. Les paiements et téléchargements seront activés ultérieurement.</p>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<div class="section-head"><h2 data-fr="L'univers NOVALYS" data-en="About NOVALYS">L'univers NOVALYS</h2><p data-fr="Une vision moderne de la création numérique." data-en="A modern vision of digital creativity.">Une vision moderne de la création numérique.</p></div>
+<div class="about-layout">
+<div class="about-card"><h3>NOVALYS — DIGITAL STUDIO</h3><p class="muted" data-fr="NOVALYS est un studio créatif qui rassemble design, motion, web et création de produits digitaux. Notre ambition : accompagner les idées de leur naissance à leur réalisation." data-en="NOVALYS is a creative studio bringing together design, motion, web and digital product creation. Our ambition is to help ideas grow from concept to reality.">NOVALYS est un studio créatif qui rassemble design, motion, web et création de produits digitaux. Notre ambition : accompagner les idées de leur naissance à leur réalisation.</p></div>
+<div class="about-card"><div class="stat">CREATE.</div><div class="stat">INNOVATE.</div><div class="stat">ELEVATE.</div><p class="muted" data-fr="La créativité sans frontières." data-en="Creativity without borders.">La créativité sans frontières.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="section-head"><h2 data-fr="Parlons de ton projet" data-en="Let's talk about your project">Parlons de ton projet</h2><p data-fr="Une idée en tête ? Prépare ton message." data-en="Have an idea? Prepare your message.">Une idée en tête ? Prépare ton message.</p></div>
+<div class="contact-layout">
+<div class="contact-card"><h3>NOVALYS</h3><p class="muted" data-fr="Design • Motion • Web • Digital • Content" data-en="Design • Motion • Web • Digital • Content">Design • Motion • Web • Digital • Content</p><p class="muted" data-fr="Écris-nous pour discuter de ton prochain projet." data-en="Contact us to discuss your next project.">Écris-nous pour discuter de ton prochain projet.</p></div>
+<form class="contact-card" id="contactForm">
+<label for="name" data-fr="Ton nom" data-en="Your name">Ton nom</label>
+<input id="name" required placeholder="Nom / Name">
+<label for="email" data-fr="Ton adresse e-mail" data-en="Your email">Ton adresse e-mail</label>
+<input id="email" type="email" required placeholder="email@example.com">
+<label for="subject" data-fr="Sujet" data-en="Subject">Sujet</label>
+<select id="subject"><option>NOVALYS DESIGN</option><option>NOVALYS MOTION</option><option>NOVALYS WEB</option><option>NOVALYS DIGITAL</option><option>NOVALYS CONTENT</option><option>Autre / Other</option></select>
+<label for="message" data-fr="Ton message" data-en="Your message">Ton message</label>
+<textarea id="message" required placeholder="Décris ton projet..."></textarea>
+<button class="btn" type="submit" data-fr="Préparer le message" data-en="Prepare message">Préparer le message</button>
+<p class="notice" data-fr="Ce formulaire prépare un e-mail dans ton application de messagerie. Il n'envoie rien automatiquement." data-en="This form prepares an email in your mail app. It does not send anything automatically.">Ce formulaire prépare un e-mail dans ton application de messagerie. Il n'envoie rien automatiquement.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="container">© <span id="year"></span> <strong>NOVALYS</strong> — DIGITAL STUDIO. <span data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></div></footer>
+
+<script>
+let currentLang="fr";
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("language").addEventListener("click",()=>{
+ currentLang=currentLang==="fr"?"en":"fr";
+ document.documentElement.lang=currentLang;
+ document.getElementById("language").textContent=currentLang==="fr"?"EN":"FR";
+ document.querySelectorAll("[data-fr]").forEach(el=>{
+  el.innerHTML=el.getAttribute("data-"+currentLang);
+ });
+});
+document.getElementById("contactForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const name=document.getElementById("name").value;
+ const email=document.getElementById("email").value;
+ const subject=document.getElementById("subject").value;
+ const message=document.getElementById("message").value;
+ const body=`Nom: ${name}\nE-mail: ${email}\nService: ${subject}\n\n${message}`;
+ window.location.href="mailto:?subject="+encodeURIComponent("Contact NOVALYS - "+subject)+"&body="+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
